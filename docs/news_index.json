@@ -1,140 +1,194 @@
 {
-  "updated": "2026-11-30 11:12",
+  "updated": "2026-12-01 18:47",
   "items": [
     {
-      "id": "4a3bdb0d",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting bo...",
-      "date": "2026-11-30",
-      "source": "MIT Tech Review",
-      "tag": "research"
+      "id": "a9a14baf",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "date": "2026-12-01",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
-      "id": "194d86ea",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "id": "b7ddbf9e",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "summary": "",
-      "date": "2026-11-30",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "297bd97b",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "url": "https://www.qbitai.com/2026/11/513915.html",
-      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-      "date": "2026-11-30",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "24dd20a8",
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "url": "https://www.qbitai.com/2026/11/513878.html",
-      "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-      "date": "2026-11-30",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "bfd403ba",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "url": "https://www.qbitai.com/2026/11/513872.html",
-      "summary": "加速布局国产化推理服务新赛道",
-      "date": "2026-11-30",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "1366a535",
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-      "url": "https://www.qbitai.com/2026/11/513865.html",
-      "summary": "无须传统仿真器或真机，练好后直接部署",
-      "date": "2026-11-30",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "bb3f88b0",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now op...",
-      "date": "2026-11-27",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "ac7ca676",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, ou...",
-      "date": "2026-11-27",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "fdc03894",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and witho...",
-      "date": "2026-11-27",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0f9e4500",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "summary": "",
-      "date": "2026-11-27",
+      "date": "2026-12-01",
       "source": "Hugging Face",
       "tag": "opensource"
     },
     {
-      "id": "d6d5e463",
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and th...",
-      "date": "2026-11-26",
+      "id": "dbc3a091",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "summary": "",
+      "date": "2026-12-01",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "86c7c475",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "summary": "“造车不是主要瓶颈了”",
+      "date": "2026-12-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "3a73377a",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ...",
+      "date": "2026-12-01",
       "source": "MIT Tech Review",
       "tag": "research"
     },
     {
-      "id": "bacf1389",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "id": "c2b7035e",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "date": "2026-12-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "3b564a1f",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is...",
+      "date": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "a2ed3444",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s...",
+      "date": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "1dc831bd",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is add...",
+      "date": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "2fb6a8be",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "date": "2026-12-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "35256998",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, whi...",
+      "date": "2026-12-01",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "8040e075",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "date": "2026-12-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "09d96b8f",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "date": "2026-12-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "192e9736",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "summary": "",
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "source": "Hugging Face",
       "tag": "opensource"
     },
     {
-      "id": "1fcdbabd",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "id": "73047332",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "date": "2026-11-30",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "25f144e0",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "summary": "",
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "source": "Hugging Face",
       "tag": "opensource"
     },
     {
-      "id": "b2b31d3a",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
+      "id": "c3ddc87b",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "date": "2026-11-30",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "22d6234e",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
       "summary": "",
-      "date": "2026-11-26",
+      "date": "2026-11-30",
       "source": "Hugging Face",
       "tag": "opensource"
     },
     {
-      "id": "085bba6f",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "summary": "",
-      "date": "2026-11-25",
-      "source": "Hugging Face",
-      "tag": "opensource"
+      "id": "918119b9",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "a7cf6815",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "421841b9",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "3cb73800",
@@ -155,42 +209,6 @@
       "tag": "OpenAI"
     },
     {
-      "id": "5b23d243",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "date": "2026-11-24",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "6e7f073c",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "date": "2026-11-24",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "b13885c6",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "summary": "",
-      "date": "2026-11-24",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "57c260d3",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date": "2026-11-24",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "5353a3c7",
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
@@ -205,24 +223,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "summary": "Gemini spark on a space background",
       "date": "2026-11-19",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "c1fbfa1a",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "date": "2026-11-19",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "d44535ff",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "date": "2026-11-18",
       "source": "Google AI Blog",
       "tag": "Google"
     }
