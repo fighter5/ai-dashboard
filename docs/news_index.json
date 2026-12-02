@@ -1,6 +1,132 @@
 {
-  "updated": "2026-12-01 18:47",
+  "updated": "2026-12-02 23:58",
   "items": [
+    {
+      "id": "676fa2e4",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "13791c10",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Fam...",
+      "date": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "4e9c7b8f",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "summary": "",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "de3271ef",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "bb2bba43",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggl...",
+      "date": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "26298168",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor ...",
+      "date": "2026-12-02",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "804602c1",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "summary": "万亿参数，2200 Token/s",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "539de871",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "5ec92f44",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "summary": "12月9日，锁定MEET2027智能未来大会",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "ede31fbd",
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "url": "https://www.qbitai.com/2026/12/514369.html",
+      "summary": "李斌：蔚来在国内还有翻倍空间",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "395ef68e",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "2c8db146",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "summary": "明年要把72颗Rubin送进太空",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "a9ce47e4",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "1d81f83e",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "summary": "",
+      "date": "2026-12-02",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
     {
       "id": "a9a14baf",
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -9,15 +135,6 @@
       "date": "2026-12-01",
       "source": "OpenAI News",
       "tag": "OpenAI"
-    },
-    {
-      "id": "b7ddbf9e",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "summary": "",
-      "date": "2026-12-01",
-      "source": "Hugging Face",
-      "tag": "opensource"
     },
     {
       "id": "dbc3a091",
@@ -29,15 +146,6 @@
       "tag": "opensource"
     },
     {
-      "id": "86c7c475",
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "summary": "“造车不是主要瓶颈了”",
-      "date": "2026-12-01",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "3a73377a",
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
@@ -47,15 +155,6 @@
       "tag": "research"
     },
     {
-      "id": "c2b7035e",
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "url": "https://www.qbitai.com/2026/12/514272.html",
-      "summary": "技术红利正在向建模之外的制作链条扩散。",
-      "date": "2026-12-01",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "3b564a1f",
       "title": "The Download: AI’s impacts on cryptography and medicine",
       "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
@@ -63,60 +162,6 @@
       "date": "2026-12-01",
       "source": "MIT Tech Review",
       "tag": "research"
-    },
-    {
-      "id": "a2ed3444",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s...",
-      "date": "2026-12-01",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "1dc831bd",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is add...",
-      "date": "2026-12-01",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "2fb6a8be",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "date": "2026-12-01",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "35256998",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, whi...",
-      "date": "2026-12-01",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "8040e075",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "summary": "用更少的Token，兑现更强的智能。",
-      "date": "2026-12-01",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "09d96b8f",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "date": "2026-12-01",
-      "source": "Qbitai",
-      "tag": "zh-news"
     },
     {
       "id": "192e9736",
@@ -137,15 +182,6 @@
       "tag": "Google"
     },
     {
-      "id": "25f144e0",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "summary": "",
-      "date": "2026-11-30",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "c3ddc87b",
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -155,37 +191,10 @@
       "tag": "Google"
     },
     {
-      "id": "22d6234e",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "summary": "",
-      "date": "2026-11-30",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "918119b9",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "date": "2026-11-30",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "a7cf6815",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "date": "2026-11-30",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "421841b9",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "date": "2026-11-30",
       "source": "OpenAI News",
       "tag": "OpenAI"
@@ -198,15 +207,6 @@
       "date": "2026-11-24",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "2fb78c77",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "date": "2026-11-24",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
     },
     {
       "id": "5353a3c7",
