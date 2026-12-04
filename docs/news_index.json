@@ -1,11 +1,164 @@
 {
-  "updated": "2026-12-02 23:58",
+  "updated": "2026-12-04 02:55",
   "items": [
+    {
+      "id": "b41f08f4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "d93e5510",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "date": "2026-12-03",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "28322134",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "date": "2026-12-03",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "d88b6940",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "6808058c",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa...",
+      "date": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "0c9985ce",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer...",
+      "date": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "fb911acb",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an...",
+      "date": "2026-12-03",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "a0f10973",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "8335df6a",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power...",
+      "date": "2026-12-03",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "76e8e517",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "34afae1a",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "4d178e96",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "summary": "AI数据行业的游戏规则变了",
+      "date": "2026-12-03",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "1ce8bb80",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "summary": "魏牌迈向全动力布局",
+      "date": "2026-12-03",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0ac63e0a",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "date": "2026-12-03",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "dbce4cfd",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "summary": "跻身300B量级第一梯队",
+      "date": "2026-12-03",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0bb02f1a",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "date": "2026-12-03",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
     {
       "id": "676fa2e4",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "6238cbd6",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "date": "2026-12-02",
       "source": "OpenAI News",
       "tag": "OpenAI"
@@ -20,15 +173,6 @@
       "tag": "research"
     },
     {
-      "id": "4e9c7b8f",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "summary": "",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "de3271ef",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -36,6 +180,15 @@
       "date": "2026-12-02",
       "source": "Hugging Face",
       "tag": "opensource"
+    },
+    {
+      "id": "841c7c5c",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+      "date": "2026-12-02",
+      "source": "Qbitai",
+      "tag": "zh-news"
     },
     {
       "id": "bb2bba43",
@@ -47,128 +200,11 @@
       "tag": "research"
     },
     {
-      "id": "26298168",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor ...",
-      "date": "2026-12-02",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "804602c1",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "summary": "万亿参数，2200 Token/s",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "539de871",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "5ec92f44",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "summary": "12月9日，锁定MEET2027智能未来大会",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "ede31fbd",
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "summary": "李斌：蔚来在国内还有翻倍空间",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "395ef68e",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "date": "2026-12-02",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "2c8db146",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "summary": "明年要把72颗Rubin送进太空",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "a9ce47e4",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "date": "2026-12-02",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "1d81f83e",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
       "summary": "",
       "date": "2026-12-02",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "a9a14baf",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "date": "2026-12-01",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "dbc3a091",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "summary": "",
-      "date": "2026-12-01",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "3a73377a",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ...",
-      "date": "2026-12-01",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "3b564a1f",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is...",
-      "date": "2026-12-01",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "192e9736",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "summary": "",
-      "date": "2026-11-30",
       "source": "Hugging Face",
       "tag": "opensource"
     },
@@ -187,42 +223,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "date": "2026-11-30",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "918119b9",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "date": "2026-11-30",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "3cb73800",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "date": "2026-11-24",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "5353a3c7",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-      "date": "2026-11-23",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "4c3ac0be",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "summary": "Gemini spark on a space background",
-      "date": "2026-11-19",
       "source": "Google AI Blog",
       "tag": "Google"
     }
