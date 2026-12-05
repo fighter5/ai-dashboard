@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-04 02:55",
+  "updated": "2026-12-05 10:19",
   "items": [
+    {
+      "id": "f1018bf3",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "date": "2026-12-05",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "2f997745",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "date": "2026-12-05",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "542798f1",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "summary": "1999年，Agent就得有记忆了",
+      "date": "2026-12-05",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "d2907acb",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "date": "2026-12-05",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "8f3ce027",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "date": "2026-12-05",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "36c9e1ec",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "date": "2026-12-04",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "aab69817",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "date": "2026-12-04",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "5bd2716a",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest...",
+      "date": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "f4c0202f",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ...",
+      "date": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "bce34ad7",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remai...",
+      "date": "2026-12-04",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "cb0c8bb2",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "date": "2026-12-04",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
     {
       "id": "b41f08f4",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -74,15 +173,6 @@
       "tag": "OpenAI"
     },
     {
-      "id": "8335df6a",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power...",
-      "date": "2026-12-03",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "76e8e517",
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
@@ -101,24 +191,6 @@
       "tag": "OpenAI"
     },
     {
-      "id": "4d178e96",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "url": "https://www.qbitai.com/2026/12/514545.html",
-      "summary": "AI数据行业的游戏规则变了",
-      "date": "2026-12-03",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "1ce8bb80",
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "url": "https://www.qbitai.com/2026/12/514540.html",
-      "summary": "魏牌迈向全动力布局",
-      "date": "2026-12-03",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "0ac63e0a",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -128,81 +200,9 @@
       "tag": "opensource"
     },
     {
-      "id": "dbce4cfd",
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "url": "https://www.qbitai.com/2026/12/514531.html",
-      "summary": "跻身300B量级第一梯队",
-      "date": "2026-12-03",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0bb02f1a",
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "url": "https://www.qbitai.com/2026/12/514527.html",
-      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-      "date": "2026-12-03",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "676fa2e4",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "date": "2026-12-02",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "6238cbd6",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "date": "2026-12-02",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "13791c10",
-      "title": "How renewables can work together for cheaper power",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Fam...",
-      "date": "2026-12-02",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "de3271ef",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "summary": "",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "841c7c5c",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "url": "https://www.qbitai.com/2026/12/514522.html",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
-      "date": "2026-12-02",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "bb2bba43",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggl...",
-      "date": "2026-12-02",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "1d81f83e",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
       "summary": "",
       "date": "2026-12-02",
       "source": "Hugging Face",
