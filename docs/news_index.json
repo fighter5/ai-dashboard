@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05 10:19",
+  "updated": "2026-12-06 09:59",
   "items": [
+    {
+      "id": "1f57e7ed",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "summary": "Agent框架也有苦涩的教训",
+      "date": "2026-12-06",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "4653a225",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
+      "date": "2026-12-06",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
     {
       "id": "f1018bf3",
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -29,22 +47,13 @@
       "tag": "zh-news"
     },
     {
-      "id": "d2907acb",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "summary": "两条技术路线，寻找四维空间的反例",
+      "id": "870ba927",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "date": "2026-12-05",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "8f3ce027",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-      "date": "2026-12-05",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "36c9e1ec",
@@ -177,15 +186,6 @@
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "date": "2026-12-03",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "34afae1a",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "date": "2026-12-03",
       "source": "OpenAI News",
       "tag": "OpenAI"
