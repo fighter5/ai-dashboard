@@ -1,50 +1,113 @@
 {
-  "updated": "2026-12-07 11:06",
+  "updated": "2026-12-08 12:54",
   "items": [
     {
-      "id": "f8136b8b",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
-      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "date": "2026-12-07",
+      "id": "d2b4a400",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "summary": "就在明天，不见不散！",
+      "date": "2026-12-08",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "ee1b672d",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
-      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "date": "2026-12-07",
+      "id": "a8521b89",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTu...",
+      "date": "2026-12-08",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "e5aeeaf9",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "summary": "守护从终端到边缘的核心数据资产",
+      "date": "2026-12-08",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "52c261a5",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
-      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
-      "date": "2026-12-07",
+      "id": "2c0f9b26",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "summary": "87美元搓出复杂3D大作",
+      "date": "2026-12-08",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "af2c2258",
-      "title": "就在周三！MEET2027就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
-      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-      "date": "2026-12-07",
+      "id": "0867fb4b",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "date": "2026-12-08",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "792713a1",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
-      "summary": "还有福利可以领取",
-      "date": "2026-12-07",
+      "id": "cf21a91e",
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "summary": "45秒直出、70个全模态参考",
+      "date": "2026-12-08",
       "source": "Qbitai",
       "tag": "zh-news"
+    },
+    {
+      "id": "9a0752ca",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "summary": "",
+      "date": "2026-12-08",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "2c0989a3",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ...",
+      "date": "2026-12-07",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "97367528",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "summary": "Abstract intersecting boxes",
+      "date": "2026-12-07",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "ed33ec44",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a sto...",
+      "date": "2026-12-07",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "df339cd0",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm...",
+      "date": "2026-12-07",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "bb5bbcbf",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "summary": "",
+      "date": "2026-12-07",
+      "source": "Hugging Face",
+      "tag": "opensource"
     },
     {
       "id": "870ba927",
@@ -78,24 +141,6 @@
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest...",
-      "date": "2026-12-04",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "f4c0202f",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ...",
-      "date": "2026-12-04",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "bce34ad7",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remai...",
       "date": "2026-12-04",
       "source": "MIT Tech Review",
       "tag": "research"
@@ -146,24 +191,6 @@
       "tag": "opensource"
     },
     {
-      "id": "6808058c",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa...",
-      "date": "2026-12-03",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0c9985ce",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer...",
-      "date": "2026-12-03",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "fb911acb",
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
@@ -191,37 +218,10 @@
       "tag": "OpenAI"
     },
     {
-      "id": "0ac63e0a",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "summary": "",
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "de3271ef",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "summary": "",
-      "date": "2026-12-02",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "73047332",
       "title": "How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "date": "2026-11-30",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "c3ddc87b",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "date": "2026-11-30",
       "source": "Google AI Blog",
       "tag": "Google"
