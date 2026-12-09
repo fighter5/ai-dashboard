@@ -1,14 +1,131 @@
 {
-  "updated": "2026-12-08 12:54",
+  "updated": "2026-12-09 14:24",
   "items": [
     {
-      "id": "d2b4a400",
-      "title": "倒计时1天！明天一起MEET2027！",
-      "url": "https://www.qbitai.com/2026/12/515992.html",
-      "summary": "就在明天，不见不散！",
-      "date": "2026-12-08",
+      "id": "d59558e8",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model th...",
+      "date": "2026-12-09",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "99794fca",
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516191.html",
+      "summary": "技术闭环始终取决于核心业务场景。",
+      "date": "2026-12-09",
       "source": "Qbitai",
       "tag": "zh-news"
+    },
+    {
+      "id": "20836fb1",
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "summary": "构建智能的前沿，以及用智能去构建的前沿",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "321d3c5a",
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "ea4c6db7",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "summary": "全球大模型代码能力强弱分化明显",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "b03410ca",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "url": "https://www.qbitai.com/2026/12/516144.html",
+      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0c444d27",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "summary": "",
+      "date": "2026-12-09",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "8d5e0033",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "summary": "",
+      "date": "2026-12-08",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "87fce945",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "date": "2026-12-08",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "8b89cad0",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ...",
+      "date": "2026-12-08",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "fc74bcb5",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "date": "2026-12-08",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "2baa29c6",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "date": "2026-12-08",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "cd2ee66c",
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "summary": "",
+      "date": "2026-12-08",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "c0c873bd",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this ...",
+      "date": "2026-12-08",
+      "source": "MIT Tech Review",
+      "tag": "research"
     },
     {
       "id": "a8521b89",
@@ -20,40 +137,22 @@
       "tag": "research"
     },
     {
-      "id": "e5aeeaf9",
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "url": "https://www.qbitai.com/2026/12/515980.html",
-      "summary": "守护从终端到边缘的核心数据资产",
+      "id": "0fa0ab41",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "date": "2026-12-08",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
-      "id": "2c0f9b26",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
-      "summary": "87美元搓出复杂3D大作",
+      "id": "2c296e29",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "date": "2026-12-08",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0867fb4b",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-      "date": "2026-12-08",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "cf21a91e",
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "url": "https://www.qbitai.com/2026/12/515917.html",
-      "summary": "45秒直出、70个全模态参考",
-      "date": "2026-12-08",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "9a0752ca",
@@ -65,15 +164,6 @@
       "tag": "opensource"
     },
     {
-      "id": "2c0989a3",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ...",
-      "date": "2026-12-07",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "97367528",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -81,24 +171,6 @@
       "date": "2026-12-07",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "ed33ec44",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a sto...",
-      "date": "2026-12-07",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "df339cd0",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm...",
-      "date": "2026-12-07",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "bb5bbcbf",
@@ -137,33 +209,6 @@
       "tag": "opensource"
     },
     {
-      "id": "5bd2716a",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest...",
-      "date": "2026-12-04",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "cb0c8bb2",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date": "2026-12-04",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "b41f08f4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "summary": "",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "d93e5510",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -178,51 +223,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
       "date": "2026-12-03",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "d88b6940",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "summary": "",
-      "date": "2026-12-03",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "fb911acb",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an...",
-      "date": "2026-12-03",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "a0f10973",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "date": "2026-12-03",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "76e8e517",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "date": "2026-12-03",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "73047332",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "date": "2026-11-30",
       "source": "Google AI Blog",
       "tag": "Google"
     }
