@@ -1,6 +1,168 @@
 {
-  "updated": "2026-12-09 14:24",
+  "updated": "2026-12-10 16:30",
   "items": [
+    {
+      "id": "f6f91cbd",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "summary": "A barn in a grass field",
+      "date": "2026-12-10",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "705a57f9",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "eb021428",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "849ecc63",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "98d7fe7a",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We che...",
+      "date": "2026-12-10",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "1385b8c1",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly ...",
+      "date": "2026-12-10",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "97b2d5c6",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "5274b539",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "d4262722",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "f4636e0c",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "2b63d573",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O...",
+      "date": "2026-12-09",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "0eb598ac",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date": "2026-12-09",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "c64f1be9",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "date": "2026-12-09",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "329092bf",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "2026-12-09",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "51100067",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "05e5112e",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "summary": "白菜价满血MiniMax H3",
+      "date": "2026-12-09",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "8bffa89b",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove...",
+      "date": "2026-12-09",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "0d1f4d29",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was strug...",
+      "date": "2026-12-09",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
     {
       "id": "d59558e8",
       "title": "The Download: AI maps the world, and reverse game theory",
@@ -38,58 +200,13 @@
       "tag": "zh-news"
     },
     {
-      "id": "ea4c6db7",
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "summary": "全球大模型代码能力强弱分化明显",
+      "id": "9194c86a",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "b03410ca",
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "url": "https://www.qbitai.com/2026/12/516144.html",
-      "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0c444d27",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "summary": "",
-      "date": "2026-12-09",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "8d5e0033",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "summary": "",
-      "date": "2026-12-08",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "87fce945",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "date": "2026-12-08",
       "source": "OpenAI News",
       "tag": "OpenAI"
-    },
-    {
-      "id": "8b89cad0",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ...",
-      "date": "2026-12-08",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "fc74bcb5",
@@ -106,123 +223,6 @@
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "date": "2026-12-08",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "cd2ee66c",
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "summary": "",
-      "date": "2026-12-08",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "c0c873bd",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this ...",
-      "date": "2026-12-08",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "a8521b89",
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTu...",
-      "date": "2026-12-08",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0fa0ab41",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "2026-12-08",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "2c296e29",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "2026-12-08",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "9a0752ca",
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "summary": "",
-      "date": "2026-12-08",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "97367528",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "summary": "Abstract intersecting boxes",
-      "date": "2026-12-07",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "bb5bbcbf",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "summary": "",
-      "date": "2026-12-07",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "870ba927",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "date": "2026-12-05",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "36c9e1ec",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "2026-12-04",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "aab69817",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "summary": "",
-      "date": "2026-12-04",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "d93e5510",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "date": "2026-12-03",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "28322134",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "date": "2026-12-03",
       "source": "Google AI Blog",
       "tag": "Google"
     }
