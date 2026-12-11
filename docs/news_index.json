@@ -1,6 +1,141 @@
 {
-  "updated": "2026-12-10 16:30",
+  "updated": "2026-12-11 17:45",
   "items": [
+    {
+      "id": "c9f0e811",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "summary": "两款语音模型，一并放送",
+      "date": "2026-12-11",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "479420c2",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "summary": "SenseNova Realita",
+      "date": "2026-12-11",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "2f6290b2",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actu...",
+      "date": "2026-12-11",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "aed3d568",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "summary": "“部分前沿研究能力超出预期”",
+      "date": "2026-12-11",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "6dd94389",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are...",
+      "date": "2026-12-11",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "752b5aac",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have...",
+      "date": "2026-12-11",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "1ac12650",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "date": "2026-12-11",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "7929a0ee",
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "date": "2026-12-11",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0dc76587",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date": "2026-12-11",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "2e762281",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "831fea8e",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "date": "2026-12-11",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "6def0ecf",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "date": "2026-12-10",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "7597da81",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "date": "2026-12-10",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "ad78fe32",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "date": "2026-12-10",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "991929d0",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "date": "2026-12-10",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
     {
       "id": "f6f91cbd",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -47,6 +182,15 @@
       "tag": "research"
     },
     {
+      "id": "ba319ed3",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
       "id": "1385b8c1",
       "title": "The EV transition is coming. What happens to gas stations?",
       "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
@@ -65,31 +209,13 @@
       "tag": "opensource"
     },
     {
-      "id": "5274b539",
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "summary": "",
+      "id": "35b2e1ca",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "d4262722",
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "summary": "",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "f4636e0c",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "summary": "",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "2b63d573",
@@ -97,132 +223,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O...",
       "date": "2026-12-09",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "0eb598ac",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "date": "2026-12-09",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "c64f1be9",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "date": "2026-12-09",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "329092bf",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "date": "2026-12-09",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "51100067",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "05e5112e",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "summary": "白菜价满血MiniMax H3",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "8bffa89b",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove...",
-      "date": "2026-12-09",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0d1f4d29",
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was strug...",
-      "date": "2026-12-09",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "d59558e8",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model th...",
-      "date": "2026-12-09",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "99794fca",
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516191.html",
-      "summary": "技术闭环始终取决于核心业务场景。",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "20836fb1",
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "url": "https://www.qbitai.com/2026/12/516185.html",
-      "summary": "构建智能的前沿，以及用智能去构建的前沿",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "321d3c5a",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "url": "https://www.qbitai.com/2026/12/516163.html",
-      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
-      "date": "2026-12-09",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "9194c86a",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "fc74bcb5",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "date": "2026-12-08",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "2baa29c6",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "date": "2026-12-08",
       "source": "Google AI Blog",
       "tag": "Google"
     }
