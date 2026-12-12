@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11 17:45",
+  "updated": "2026-12-12 16:37",
   "items": [
+    {
+      "id": "041adb55",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "6337ac70",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building...",
+      "date": "2026-12-11",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
     {
       "id": "c9f0e811",
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -191,15 +209,6 @@
       "tag": "OpenAI"
     },
     {
-      "id": "1385b8c1",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly ...",
-      "date": "2026-12-10",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "97b2d5c6",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -207,15 +216,6 @@
       "date": "2026-12-10",
       "source": "Hugging Face",
       "tag": "opensource"
-    },
-    {
-      "id": "35b2e1ca",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "date": "2026-12-10",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
     },
     {
       "id": "2b63d573",
