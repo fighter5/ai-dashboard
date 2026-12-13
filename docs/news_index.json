@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-12 16:37",
+  "updated": "2026-12-13 15:39",
   "items": [
+    {
+      "id": "dcadd9b3",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "summary": "纯代码Coding出有声视频",
+      "date": "2026-12-12",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "3840fcab",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "summary": "机器人必须及时应对变化",
+      "date": "2026-12-12",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "c0da5296",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "date": "2026-12-12",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "59e4738a",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "summary": "把自家生态整闭环了…",
+      "date": "2026-12-12",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
     {
       "id": "041adb55",
       "title": "Introducing GPT‑6.3 Astra",
@@ -29,15 +65,6 @@
       "tag": "zh-news"
     },
     {
-      "id": "479420c2",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "summary": "SenseNova Realita",
-      "date": "2026-12-11",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "2f6290b2",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -45,15 +72,6 @@
       "date": "2026-12-11",
       "source": "MIT Tech Review",
       "tag": "research"
-    },
-    {
-      "id": "aed3d568",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "summary": "“部分前沿研究能力超出预期”",
-      "date": "2026-12-11",
-      "source": "Qbitai",
-      "tag": "zh-news"
     },
     {
       "id": "6dd94389",
@@ -72,24 +90,6 @@
       "date": "2026-12-11",
       "source": "MIT Tech Review",
       "tag": "research"
-    },
-    {
-      "id": "1ac12650",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "date": "2026-12-11",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "7929a0ee",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "date": "2026-12-11",
-      "source": "Qbitai",
-      "tag": "zh-news"
     },
     {
       "id": "0dc76587",
