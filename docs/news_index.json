@@ -1,39 +1,66 @@
 {
-  "updated": "2026-12-13 15:39",
+  "updated": "2026-12-14 16:58",
   "items": [
     {
-      "id": "dcadd9b3",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "summary": "纯代码Coding出有声视频",
-      "date": "2026-12-12",
+      "id": "38762b89",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI...",
+      "date": "2026-12-14",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "1b9ca41a",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a...",
+      "date": "2026-12-14",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "e03cfc42",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "summary": "调库侠的尽头是手搓算子",
+      "date": "2026-12-14",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "3840fcab",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516713.html",
-      "summary": "机器人必须及时应对变化",
-      "date": "2026-12-12",
+      "id": "d74defce",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "date": "2026-12-14",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "c0da5296",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "url": "https://www.qbitai.com/2026/12/516705.html",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-      "date": "2026-12-12",
+      "id": "0f3ac91a",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "summary": "“智效比”是模型落地的关键",
+      "date": "2026-12-14",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "59e4738a",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "summary": "把自家生态整闭环了…",
-      "date": "2026-12-12",
+      "id": "0d3f1518",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "date": "2026-12-14",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "c86f4cd0",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "date": "2026-12-14",
       "source": "Qbitai",
       "tag": "zh-news"
     },
@@ -56,15 +83,6 @@
       "tag": "research"
     },
     {
-      "id": "c9f0e811",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "summary": "两款语音模型，一并放送",
-      "date": "2026-12-11",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "2f6290b2",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -78,15 +96,6 @@
       "title": "Four not-quite-breakthroughs that will shape 2027",
       "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
       "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are...",
-      "date": "2026-12-11",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "752b5aac",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have...",
       "date": "2026-12-11",
       "source": "MIT Tech Review",
       "tag": "research"
@@ -189,15 +198,6 @@
       "date": "2026-12-10",
       "source": "OpenAI News",
       "tag": "OpenAI"
-    },
-    {
-      "id": "98d7fe7a",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We che...",
-      "date": "2026-12-10",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "ba319ed3",
