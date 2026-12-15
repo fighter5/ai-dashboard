@@ -1,6 +1,204 @@
 {
-  "updated": "2026-12-14 16:58",
+  "updated": "2026-12-15 21:19",
   "items": [
+    {
+      "id": "ef464003",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "61961e36",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "summary": "a video showing the flow launch film",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "37f7608a",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "d270f1b1",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "2c8b1622",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedest...",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "f2cc550c",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "d027c1ff",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "4d213521",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "8e10f9bd",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "fb02ff7a",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn ...",
+      "date": "2026-12-15",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "456153e7",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "summary": "商汤SenseNova 6.9 Flash",
+      "date": "2026-12-15",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "3cf6f3da",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "date": "2026-12-15",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "c71dbdf1",
+      "title": "国产超节点，“旗舰”来了！",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "summary": "单柜192卡全互连",
+      "date": "2026-12-15",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "c35b6c07",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "date": "2026-12-15",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "56ea739a",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "3a2d72ea",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that,...",
+      "date": "2026-12-15",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "d059abd9",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "59b3a083",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "8f574641",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "34fbc57f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "summary": "",
+      "date": "2026-12-15",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "384a148c",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "date": "2026-12-14",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "462d659d",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Bria...",
+      "date": "2026-12-14",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
     {
       "id": "38762b89",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -20,209 +218,11 @@
       "tag": "research"
     },
     {
-      "id": "e03cfc42",
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
-      "summary": "调库侠的尽头是手搓算子",
-      "date": "2026-12-14",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "d74defce",
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "url": "https://www.qbitai.com/2026/12/517224.html",
-      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-      "date": "2026-12-14",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0f3ac91a",
-      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517194.html",
-      "summary": "“智效比”是模型落地的关键",
-      "date": "2026-12-14",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0d3f1518",
-      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-      "url": "https://www.qbitai.com/2026/12/517193.html",
-      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-      "date": "2026-12-14",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "c86f4cd0",
-      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-      "url": "https://www.qbitai.com/2026/12/517161.html",
-      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-      "date": "2026-12-14",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "041adb55",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "date": "2026-12-11",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "6337ac70",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building...",
-      "date": "2026-12-11",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "2f6290b2",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actu...",
-      "date": "2026-12-11",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "6dd94389",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are...",
-      "date": "2026-12-11",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0dc76587",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "date": "2026-12-11",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "2e762281",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "summary": "",
-      "date": "2026-12-11",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "831fea8e",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "summary": "",
-      "date": "2026-12-11",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "6def0ecf",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "summary": "",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "7597da81",
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "date": "2026-12-10",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "ad78fe32",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "date": "2026-12-10",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "991929d0",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "date": "2026-12-10",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "f6f91cbd",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "summary": "A barn in a grass field",
-      "date": "2026-12-10",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "705a57f9",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "summary": "",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "eb021428",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "2026-12-10",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "849ecc63",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "2026-12-10",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "ba319ed3",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "2026-12-10",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "97b2d5c6",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "summary": "",
-      "date": "2026-12-10",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "2b63d573",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O...",
-      "date": "2026-12-09",
       "source": "Google AI Blog",
       "tag": "Google"
     }
