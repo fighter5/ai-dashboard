@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-16 13:14",
+  "updated": "2026-12-17 08:08",
   "items": [
+    {
+      "id": "cc6d3e1d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "date": "2026-12-16",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "a82216f2",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir...",
+      "date": "2026-12-16",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "3987f4a3",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding ...",
+      "date": "2026-12-16",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "2d1e65c5",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar...",
+      "date": "2026-12-16",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "331df55f",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI...",
+      "date": "2026-12-16",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "0dc695fb",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary": "",
+      "date": "2026-12-16",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "b1a250de",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "summary": "用上了5年前的芯片",
+      "date": "2026-12-16",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0ca916e7",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "date": "2026-12-16",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
     {
       "id": "de27f570",
       "title": "Introducing AI @ Work",
@@ -11,6 +83,33 @@
       "tag": "research"
     },
     {
+      "id": "6d3153d8",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "date": "2026-12-16",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "1c5d814a",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "date": "2026-12-16",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "7720c62b",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "date": "2026-12-16",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
       "id": "2698f345",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -18,6 +117,24 @@
       "date": "2026-12-16",
       "source": "OpenAI News",
       "tag": "OpenAI"
+    },
+    {
+      "id": "991797d0",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "588ba285",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "",
+      "date": "2026-12-16",
+      "source": "Hugging Face",
+      "tag": "opensource"
     },
     {
       "id": "ef464003",
@@ -101,78 +218,6 @@
       "tag": "Google"
     },
     {
-      "id": "fb02ff7a",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn ...",
-      "date": "2026-12-15",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "456153e7",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
-      "summary": "商汤SenseNova 6.9 Flash",
-      "date": "2026-12-15",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "3cf6f3da",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "url": "https://www.qbitai.com/2026/12/517395.html",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-      "date": "2026-12-15",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "c71dbdf1",
-      "title": "国产超节点，“旗舰”来了！",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
-      "summary": "单柜192卡全互连",
-      "date": "2026-12-15",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "c35b6c07",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-      "date": "2026-12-15",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "56ea739a",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "3a2d72ea",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that,...",
-      "date": "2026-12-15",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "d059abd9",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "date": "2026-12-15",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "59b3a083",
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
@@ -180,51 +225,6 @@
       "date": "2026-12-15",
       "source": "OpenAI News",
       "tag": "OpenAI"
-    },
-    {
-      "id": "8f574641",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "34fbc57f",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "462d659d",
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Bria...",
-      "date": "2026-12-14",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "38762b89",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI...",
-      "date": "2026-12-14",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "7597da81",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "date": "2026-12-10",
-      "source": "Google AI Blog",
-      "tag": "Google"
     }
   ]
 }
