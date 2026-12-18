@@ -1,6 +1,177 @@
 {
-  "updated": "2026-12-17 08:08",
+  "updated": "2026-12-18 07:51",
   "items": [
+    {
+      "id": "ebca92d3",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "ee648e07",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "661040b5",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes...",
+      "date": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "5482f6c5",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "659b5fc0",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "date": "2026-12-17",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "68f78e44",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "date": "2026-12-17",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "74d9d304",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "f5b26058",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "summary": "Scrolling collage of various artistic works",
+      "date": "2026-12-17",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "97218ef6",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It...",
+      "date": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "2984f506",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "summary": "跨本体跨任务零样本泛化",
+      "date": "2026-12-17",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "e6e2dae7",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "summary": "24小时AI自主科研系统，完全开源",
+      "date": "2026-12-17",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "f1164db3",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp...",
+      "date": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "e81e719b",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "国产算力生态迎来新变量",
+      "date": "2026-12-17",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "a34ab912",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "date": "2026-12-17",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "14449e4f",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "date": "2026-12-17",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "f72073fb",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At ...",
+      "date": "2026-12-17",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "2e94190f",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "02f8206e",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "13bea05a",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "summary": "",
+      "date": "2026-12-17",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
     {
       "id": "cc6d3e1d",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -18,96 +189,6 @@
       "date": "2026-12-16",
       "source": "MIT Tech Review",
       "tag": "research"
-    },
-    {
-      "id": "3987f4a3",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding ...",
-      "date": "2026-12-16",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "2d1e65c5",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar...",
-      "date": "2026-12-16",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "331df55f",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI...",
-      "date": "2026-12-16",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "0dc695fb",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "summary": "",
-      "date": "2026-12-16",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "b1a250de",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "summary": "用上了5年前的芯片",
-      "date": "2026-12-16",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "0ca916e7",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "date": "2026-12-16",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "de27f570",
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug int...",
-      "date": "2026-12-16",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "6d3153d8",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "date": "2026-12-16",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "1c5d814a",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "date": "2026-12-16",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "7720c62b",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "summary": "多场景交互AI硬件解决方案发布",
-      "date": "2026-12-16",
-      "source": "Qbitai",
-      "tag": "zh-news"
     },
     {
       "id": "2698f345",
@@ -128,24 +209,6 @@
       "tag": "OpenAI"
     },
     {
-      "id": "588ba285",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "summary": "",
-      "date": "2026-12-16",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "ef464003",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "61961e36",
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -155,73 +218,10 @@
       "tag": "Google"
     },
     {
-      "id": "d270f1b1",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "2026-12-15",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "37f7608a",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "2c8b1622",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedest...",
-      "date": "2026-12-15",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "f2cc550c",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "d027c1ff",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "summary": "",
-      "date": "2026-12-15",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "4d213521",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "date": "2026-12-15",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "8e10f9bd",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "date": "2026-12-15",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "59b3a083",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "date": "2026-12-15",
       "source": "OpenAI News",
       "tag": "OpenAI"
