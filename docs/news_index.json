@@ -1,10 +1,145 @@
 {
-  "updated": "2026-12-18 07:51",
+  "updated": "2026-12-19 07:32",
   "items": [
+    {
+      "id": "03c64c58",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "date": "2026-12-18",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "0403b236",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "date": "2026-12-18",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "935539d6",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "summary": "大Bench理论是对的",
+      "date": "2026-12-18",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "746b6662",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One co...",
+      "date": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "eb26097c",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "b30a1dcf",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi...",
+      "date": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "e6e77985",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo...",
+      "date": "2026-12-18",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "479be22d",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "summary": "",
+      "date": "2026-12-18",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "013c4d5e",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "summary": "Livo要做仿生大脑。",
+      "date": "2026-12-18",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "63fdd6f7",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "summary": "还是算力的问题",
+      "date": "2026-12-18",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "f001ab0c",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "e451cf92",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
     {
       "id": "ebca92d3",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "date": "2026-12-18",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
+      "id": "b7d2f28e",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "6bf88056",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "bd02d047",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "summary": "",
       "date": "2026-12-18",
       "source": "Hugging Face",
@@ -56,15 +191,6 @@
       "tag": "Google"
     },
     {
-      "id": "74d9d304",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "date": "2026-12-17",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "f5b26058",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -83,90 +209,9 @@
       "tag": "research"
     },
     {
-      "id": "2984f506",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "summary": "跨本体跨任务零样本泛化",
-      "date": "2026-12-17",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "e6e2dae7",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "summary": "24小时AI自主科研系统，完全开源",
-      "date": "2026-12-17",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "f1164db3",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp...",
-      "date": "2026-12-17",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "e81e719b",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "summary": "国产算力生态迎来新变量",
-      "date": "2026-12-17",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "a34ab912",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "date": "2026-12-17",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "14449e4f",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "date": "2026-12-17",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "f72073fb",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At ...",
-      "date": "2026-12-17",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "2e94190f",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "date": "2026-12-17",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "02f8206e",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "13bea05a",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
       "summary": "",
       "date": "2026-12-17",
       "source": "Hugging Face",
@@ -180,51 +225,6 @@
       "date": "2026-12-16",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "a82216f2",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir...",
-      "date": "2026-12-16",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "2698f345",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "date": "2026-12-16",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "991797d0",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "date": "2026-12-16",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "61961e36",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "summary": "a video showing the flow launch film",
-      "date": "2026-12-15",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "37f7608a",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
     }
   ]
 }
