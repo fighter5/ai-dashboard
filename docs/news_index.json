@@ -1,50 +1,149 @@
 {
-  "updated": "2026-12-21 08:31",
+  "updated": "2026-12-22 08:33",
   "items": [
     {
-      "id": "e0b85b1f",
-      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-      "url": "https://www.qbitai.com/2026/12/518289.html",
-      "summary": "把“人机共生社会”装进一个手机App",
-      "date": "2026-12-21",
+      "id": "ddd5f513",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "date": "2026-12-22",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "1e9233f4",
-      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-      "url": "https://www.qbitai.com/2026/12/518286.html",
+      "id": "353e2372",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "summary": "宝马紧急回应",
+      "date": "2026-12-22",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "094c5943",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "summary": "Token 用得起，也用得放心",
+      "date": "2026-12-22",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "f77bc189",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
+      "date": "2026-12-22",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "4eb29138",
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "summary": "奥特曼&#038;达里奥专属小情歌笑拉了",
+      "date": "2026-12-22",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "7b0d0098",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi...",
+      "date": "2026-12-21",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "7d88de92",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "summary": "",
       "date": "2026-12-21",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "Hugging Face",
+      "tag": "opensource"
     },
     {
-      "id": "79ada079",
-      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
-      "url": "https://www.qbitai.com/2026/12/518279.html",
-      "summary": "蔚来再立3年内Flag",
+      "id": "0c400399",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "",
       "date": "2026-12-21",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "Hugging Face",
+      "tag": "opensource"
     },
     {
-      "id": "6f15f2ca",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "summary": "模型与硬件的协同边界，正在被重新定义",
-      "date": "2026-12-20",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "id": "0309ae10",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "date": "2026-12-21",
+      "source": "Google AI Blog",
+      "tag": "Google"
     },
     {
-      "id": "53c70d82",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "summary": "从算得更少转向硬件代价最小",
-      "date": "2026-12-20",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "id": "6ec55bfb",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "9fc08736",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom ...",
+      "date": "2026-12-21",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "3077fc10",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to...",
+      "date": "2026-12-21",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "da1f2346",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "0b22b90d",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "868e80f6",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "95749477",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "03c64c58",
@@ -65,15 +164,6 @@
       "tag": "research"
     },
     {
-      "id": "eb26097c",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "date": "2026-12-18",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
       "id": "b30a1dcf",
       "title": "Why people aren’t always on board with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
@@ -81,60 +171,6 @@
       "date": "2026-12-18",
       "source": "MIT Tech Review",
       "tag": "research"
-    },
-    {
-      "id": "e6e77985",
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo...",
-      "date": "2026-12-18",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "f001ab0c",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "date": "2026-12-18",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "e451cf92",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "date": "2026-12-18",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "ebca92d3",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "summary": "",
-      "date": "2026-12-18",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "b7d2f28e",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "date": "2026-12-18",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "6bf88056",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "date": "2026-12-18",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
     },
     {
       "id": "bd02d047",
@@ -153,15 +189,6 @@
       "date": "2026-12-17",
       "source": "Hugging Face",
       "tag": "opensource"
-    },
-    {
-      "id": "661040b5",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes...",
-      "date": "2026-12-17",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "5482f6c5",
@@ -196,33 +223,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "summary": "Scrolling collage of various artistic works",
       "date": "2026-12-17",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "97218ef6",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It...",
-      "date": "2026-12-17",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "02f8206e",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "cc6d3e1d",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "date": "2026-12-16",
       "source": "Google AI Blog",
       "tag": "Google"
     }
