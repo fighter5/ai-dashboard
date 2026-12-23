@@ -1,50 +1,104 @@
 {
-  "updated": "2026-12-22 08:33",
+  "updated": "2026-12-23 08:26",
   "items": [
     {
-      "id": "ddd5f513",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "url": "https://www.qbitai.com/2026/12/518786.html",
-      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-      "date": "2026-12-22",
+      "id": "634aa562",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "date": "2026-12-23",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "353e2372",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "url": "https://www.qbitai.com/2026/12/518770.html",
-      "summary": "宝马紧急回应",
-      "date": "2026-12-22",
+      "id": "51375f05",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "summary": "李开复2027最新AI认知分享。",
+      "date": "2026-12-23",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "094c5943",
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "url": "https://www.qbitai.com/2026/12/518764.html",
-      "summary": "Token 用得起，也用得放心",
-      "date": "2026-12-22",
+      "id": "b7f34b4b",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "summary": "",
+      "date": "2026-12-23",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "f77bc189",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "url": "https://www.qbitai.com/2026/12/518752.html",
-      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-      "date": "2026-12-22",
+      "id": "df5b064a",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "date": "2026-12-23",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "4eb29138",
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "url": "https://www.qbitai.com/2026/12/518730.html",
-      "summary": "奥特曼&#038;达里奥专属小情歌笑拉了",
-      "date": "2026-12-22",
+      "id": "939d3568",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "date": "2026-12-23",
       "source": "Qbitai",
       "tag": "zh-news"
+    },
+    {
+      "id": "84e64b8c",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "af24c033",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for M...",
+      "date": "2026-12-22",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "41c378d8",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
+    },
+    {
+      "id": "bee65440",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ...",
+      "date": "2026-12-22",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "8a674116",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusiv...",
+      "date": "2026-12-22",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "b1d8e2fc",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "tag": "OpenAI"
     },
     {
       "id": "7b0d0098",
@@ -101,46 +155,10 @@
       "tag": "research"
     },
     {
-      "id": "3077fc10",
-      "title": "The six worst technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to...",
-      "date": "2026-12-21",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
       "id": "da1f2346",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "date": "2026-12-21",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "0b22b90d",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "date": "2026-12-21",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "868e80f6",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "date": "2026-12-21",
-      "source": "OpenAI News",
-      "tag": "OpenAI"
-    },
-    {
-      "id": "95749477",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "date": "2026-12-21",
       "source": "OpenAI News",
       "tag": "OpenAI"
@@ -153,24 +171,6 @@
       "date": "2026-12-18",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "746b6662",
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One co...",
-      "date": "2026-12-18",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "b30a1dcf",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi...",
-      "date": "2026-12-18",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "bd02d047",
