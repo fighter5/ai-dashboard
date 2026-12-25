@@ -1,41 +1,59 @@
 {
-  "updated": "2026-12-24 08:25",
+  "updated": "2026-12-25 08:41",
   "items": [
     {
-      "id": "b6f7b2cf",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "url": "https://www.qbitai.com/2026/12/519232.html",
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "date": "2026-12-24",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "cc39719c",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "id": "8346f0f8",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
       "summary": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "b11cd7d6",
-      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-      "url": "https://www.qbitai.com/2026/12/519165.html",
-      "summary": "AI办公四强浮出水面。",
-      "date": "2026-12-24",
+      "id": "77e9be7e",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "summary": "Adam之父也差点丢饭碗",
+      "date": "2026-12-25",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "e20a3442",
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "url": "https://www.qbitai.com/2026/12/519077.html",
-      "summary": "通用AI的工业化改造",
-      "date": "2026-12-24",
+      "id": "4df41507",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "summary": "脏数据清洗、网页开发一句话搞定",
+      "date": "2026-12-25",
       "source": "Qbitai",
       "tag": "zh-news"
+    },
+    {
+      "id": "a06af5f3",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "summary": "“需要制造制造机器的机器”",
+      "date": "2026-12-25",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "0aa2d1de",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "date": "2026-12-25",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "c8385a7f",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi...",
+      "date": "2026-12-24",
+      "source": "MIT Tech Review",
+      "tag": "research"
     },
     {
       "id": "9cd15b36",
@@ -65,28 +83,10 @@
       "tag": "research"
     },
     {
-      "id": "d7141b09",
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "url": "https://www.qbitai.com/2026/12/519073.html",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-      "date": "2026-12-23",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "1d44d2bb",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in scienc...",
-      "date": "2026-12-23",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "76fdafa8",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from hi...",
       "date": "2026-12-23",
       "source": "MIT Tech Review",
       "tag": "research"
