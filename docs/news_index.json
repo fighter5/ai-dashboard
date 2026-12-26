@@ -1,50 +1,59 @@
 {
-  "updated": "2026-12-25 08:41",
+  "updated": "2026-12-26 08:16",
   "items": [
     {
-      "id": "8346f0f8",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "summary": "",
-      "date": "2026-12-25",
+      "id": "f33c0d10",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "summary": "OpenAI要办学校了。",
+      "date": "2026-12-26",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "77e9be7e",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "summary": "Adam之父也差点丢饭碗",
-      "date": "2026-12-25",
+      "id": "300498a4",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "summary": "AI的数据供给，也要拼工业化",
+      "date": "2026-12-26",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "4df41507",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "url": "https://www.qbitai.com/2026/12/519467.html",
-      "summary": "脏数据清洗、网页开发一句话搞定",
-      "date": "2026-12-25",
+      "id": "7cd26731",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "summary": "从精准归因到能力演进",
+      "date": "2026-12-26",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "a06af5f3",
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "url": "https://www.qbitai.com/2026/12/519455.html",
-      "summary": "“需要制造制造机器的机器”",
-      "date": "2026-12-25",
+      "id": "0d2a3418",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "date": "2026-12-26",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "0aa2d1de",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "summary": "模型、MCP、Agent三大网关合一",
-      "date": "2026-12-25",
+      "id": "45bbfd80",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "date": "2026-12-26",
       "source": "Qbitai",
       "tag": "zh-news"
+    },
+    {
+      "id": "e0849493",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an...",
+      "date": "2026-12-25",
+      "source": "MIT Tech Review",
+      "tag": "research"
     },
     {
       "id": "c8385a7f",
@@ -78,15 +87,6 @@
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramír...",
-      "date": "2026-12-23",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "1d44d2bb",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in scienc...",
       "date": "2026-12-23",
       "source": "MIT Tech Review",
       "tag": "research"
