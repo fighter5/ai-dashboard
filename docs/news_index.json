@@ -1,50 +1,77 @@
 {
-  "updated": "2026-12-28 09:27",
+  "updated": "2026-12-29 09:12",
   "items": [
     {
-      "id": "cc54835e",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "summary": "巨头集体拉闸",
+      "id": "44d1b13b",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "summary": "国产算力快速适配",
+      "date": "2026-12-29",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "f18c8f49",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "date": "2026-12-29",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "5f564e9d",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "summary": "教机器人新本领，只需三步",
+      "date": "2026-12-29",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "e754bf2e",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "summary": "“Agent一天，地上一年”",
+      "date": "2026-12-29",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "7fe856b1",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "date": "2026-12-28",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "4bd3c642",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "summary": "在慢行业里做确定的事",
       "date": "2026-12-28",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "0477e04a",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "summary": "成本节省率最高达66.5%",
+      "id": "138f3850",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might...",
       "date": "2026-12-28",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "MIT Tech Review",
+      "tag": "research"
     },
     {
-      "id": "c1baeb4d",
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "url": "https://www.qbitai.com/2026/12/519897.html",
-      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "id": "8f1a8114",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m...",
       "date": "2026-12-28",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "67dcc16a",
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
-      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-      "date": "2026-12-28",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "16ffef41",
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "date": "2026-12-28",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "MIT Tech Review",
+      "tag": "research"
     },
     {
       "id": "e0849493",
@@ -69,24 +96,6 @@
       "title": "The problem with crop-based jet fuel",
       "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or S...",
-      "date": "2026-12-23",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "76c7210e",
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review...",
-      "date": "2026-12-23",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "1a35c620",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramír...",
       "date": "2026-12-23",
       "source": "MIT Tech Review",
       "tag": "research"
@@ -213,15 +222,6 @@
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "date": "2026-12-17",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "f5b26058",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "summary": "Scrolling collage of various artistic works",
       "date": "2026-12-17",
       "source": "Google AI Blog",
       "tag": "Google"
