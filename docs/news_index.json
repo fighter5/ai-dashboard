@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-29 09:12",
+  "updated": "2026-12-30 09:02",
   "items": [
+    {
+      "id": "aa712122",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "date": "2026-12-29",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "ba3e490d",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "date": "2026-12-29",
+      "source": "Google AI Blog",
+      "tag": "Google"
+    },
+    {
+      "id": "7b3d4ee0",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fift...",
+      "date": "2026-12-29",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "a7914a6e",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune....",
+      "date": "2026-12-29",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
     {
       "id": "44d1b13b",
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -79,24 +115,6 @@
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an...",
       "date": "2026-12-25",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "c8385a7f",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi...",
-      "date": "2026-12-24",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "9cd15b36",
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or S...",
-      "date": "2026-12-23",
       "source": "MIT Tech Review",
       "tag": "research"
     },
@@ -207,24 +225,6 @@
       "date": "2026-12-17",
       "source": "Hugging Face",
       "tag": "opensource"
-    },
-    {
-      "id": "659b5fc0",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "date": "2026-12-17",
-      "source": "Google AI Blog",
-      "tag": "Google"
-    },
-    {
-      "id": "68f78e44",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "date": "2026-12-17",
-      "source": "Google AI Blog",
-      "tag": "Google"
     }
   ]
 }
