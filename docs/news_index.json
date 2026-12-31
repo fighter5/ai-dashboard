@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-30 09:02",
+  "updated": "2026-12-31 09:00",
   "items": [
+    {
+      "id": "e68456f6",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "summary": "",
+      "date": "2026-12-31",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "fd33010c",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "summary": "让前沿模型真正服务于生产",
+      "date": "2026-12-31",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "b1a67b1e",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "date": "2026-12-30",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "d0b19f8a",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "date": "2026-12-30",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "e81000a6",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "date": "2026-12-30",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "ecd9c542",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosi...",
+      "date": "2026-12-30",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "c3c9ba82",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy pro...",
+      "date": "2026-12-30",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "94b48976",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. J...",
+      "date": "2026-12-30",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
     {
       "id": "aa712122",
       "title": "60 of our biggest announcements in 2026",
@@ -38,42 +110,6 @@
       "tag": "research"
     },
     {
-      "id": "44d1b13b",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
-      "summary": "国产算力快速适配",
-      "date": "2026-12-29",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "f18c8f49",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "url": "https://www.qbitai.com/2026/12/520014.html",
-      "summary": "OpenAI又把编程门槛打下来了！",
-      "date": "2026-12-29",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "5f564e9d",
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-      "url": "https://www.qbitai.com/2026/12/519999.html",
-      "summary": "教机器人新本领，只需三步",
-      "date": "2026-12-29",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "e754bf2e",
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "url": "https://www.qbitai.com/2026/12/519988.html",
-      "summary": "“Agent一天，地上一年”",
-      "date": "2026-12-29",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
       "id": "7fe856b1",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -81,42 +117,6 @@
       "date": "2026-12-28",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "4bd3c642",
-      "title": "刚刚，中国第一家年销百万的新势力诞生了",
-      "url": "https://www.qbitai.com/2026/12/519965.html",
-      "summary": "在慢行业里做确定的事",
-      "date": "2026-12-28",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "138f3850",
-      "title": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might...",
-      "date": "2026-12-28",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "8f1a8114",
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m...",
-      "date": "2026-12-28",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "e0849493",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an...",
-      "date": "2026-12-25",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "b8db9f7a",
