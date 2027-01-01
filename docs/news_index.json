@@ -1,48 +1,57 @@
 {
-  "updated": "2026-12-31 09:00",
+  "updated": "2027-01-01 09:25",
   "items": [
     {
-      "id": "e68456f6",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "summary": "",
+      "id": "729edae9",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan...",
+      "date": "2026-12-31",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "f79763c5",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "summary": "模型能力用于新的行业作业任务",
       "date": "2026-12-31",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "fd33010c",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "summary": "让前沿模型真正服务于生产",
+      "id": "5bbfb68d",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "summary": "「我们真是一群弱智。」",
       "date": "2026-12-31",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "b1a67b1e",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "date": "2026-12-30",
+      "id": "c4718e2b",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "date": "2026-12-31",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "d0b19f8a",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "date": "2026-12-30",
+      "id": "9b2ce297",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "date": "2026-12-31",
       "source": "Qbitai",
       "tag": "zh-news"
     },
     {
-      "id": "e81000a6",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "date": "2026-12-30",
+      "id": "098c2c99",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "summary": "连10后都进命题组了",
+      "date": "2026-12-31",
       "source": "Qbitai",
       "tag": "zh-news"
     },
@@ -74,6 +83,15 @@
       "tag": "research"
     },
     {
+      "id": "51f12850",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "date": "2026-12-30",
+      "source": "Hugging Face",
+      "tag": "opensource"
+    },
+    {
       "id": "aa712122",
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -96,15 +114,6 @@
       "title": "How will we know when we’ve found life beyond Earth?",
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fift...",
-      "date": "2026-12-29",
-      "source": "MIT Tech Review",
-      "tag": "research"
-    },
-    {
-      "id": "a7914a6e",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune....",
       "date": "2026-12-29",
       "source": "MIT Tech Review",
       "tag": "research"
@@ -212,15 +221,6 @@
       "id": "ee648e07",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "summary": "",
-      "date": "2026-12-17",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
-      "id": "5482f6c5",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "summary": "",
       "date": "2026-12-17",
       "source": "Hugging Face",
