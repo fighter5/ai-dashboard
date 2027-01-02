@@ -1,6 +1,60 @@
 {
-  "updated": "2027-01-01 09:25",
+  "updated": "2027-01-02 08:51",
   "items": [
+    {
+      "id": "9dbacbf3",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "date": "2027-01-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "1feae2cc",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter ...",
+      "date": "2027-01-01",
+      "source": "MIT Tech Review",
+      "tag": "research"
+    },
+    {
+      "id": "8b8ad3d3",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "date": "2027-01-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "93f4d3fe",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "summary": "16张卡单月抠出10万利润",
+      "date": "2027-01-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "756ff026",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "summary": "刚道歉又翻车了……",
+      "date": "2027-01-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
+    {
+      "id": "5d7a79ea",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "date": "2027-01-01",
+      "source": "Qbitai",
+      "tag": "zh-news"
+    },
     {
       "id": "729edae9",
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -11,49 +65,13 @@
       "tag": "research"
     },
     {
-      "id": "f79763c5",
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "url": "https://www.qbitai.com/2026/12/520408.html",
-      "summary": "模型能力用于新的行业作业任务",
+      "id": "51f12850",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
       "date": "2026-12-31",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "5bbfb68d",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "url": "https://www.qbitai.com/2026/12/520409.html",
-      "summary": "「我们真是一群弱智。」",
-      "date": "2026-12-31",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "c4718e2b",
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "url": "https://www.qbitai.com/2026/12/520392.html",
-      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "date": "2026-12-31",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "9b2ce297",
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "url": "https://www.qbitai.com/2026/12/520348.html",
-      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-      "date": "2026-12-31",
-      "source": "Qbitai",
-      "tag": "zh-news"
-    },
-    {
-      "id": "098c2c99",
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "url": "https://www.qbitai.com/2026/12/520322.html",
-      "summary": "连10后都进命题组了",
-      "date": "2026-12-31",
-      "source": "Qbitai",
-      "tag": "zh-news"
+      "source": "Hugging Face",
+      "tag": "opensource"
     },
     {
       "id": "ecd9c542",
@@ -83,15 +101,6 @@
       "tag": "research"
     },
     {
-      "id": "51f12850",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "date": "2026-12-30",
-      "source": "Hugging Face",
-      "tag": "opensource"
-    },
-    {
       "id": "aa712122",
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -108,15 +117,6 @@
       "date": "2026-12-29",
       "source": "Google AI Blog",
       "tag": "Google"
-    },
-    {
-      "id": "7b3d4ee0",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fift...",
-      "date": "2026-12-29",
-      "source": "MIT Tech Review",
-      "tag": "research"
     },
     {
       "id": "7fe856b1",
